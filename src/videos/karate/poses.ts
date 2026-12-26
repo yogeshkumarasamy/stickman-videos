@@ -1,0 +1,445 @@
+import { makePose, type PoseEdit } from "../../shared/character/pose";
+
+export function pose(edit: PoseEdit = {}) {
+  return makePose(edit);
+}
+
+export const REST = pose();
+
+export const ATTENTION = pose({
+  hipsPos: [0, 0.92, 0],
+  hipsRot: [0, 18, 0],
+  spine: [4, 0, 0],
+  chest: [2, 0, 0],
+  head: [-4, -8, 0],
+  upperArmL: [8, 0, 12],
+  upperArmR: [8, 0, -12],
+  forearmL: [12, 0, 0],
+  forearmR: [12, 0, 0],
+  thighL: [2, 0, 4],
+  thighR: [2, 0, -4],
+});
+
+export const BOW = pose({
+  hipsPos: [0, 0.88, 0.02],
+  hipsRot: [18, 18, 0],
+  spine: [22, 0, 0],
+  chest: [16, 0, 0],
+  neck: [10, 0, 0],
+  head: [8, 0, 0],
+  upperArmL: [18, 0, 16],
+  upperArmR: [18, 0, -16],
+  forearmL: [8, 0, 0],
+  forearmR: [8, 0, 0],
+  thighL: [-8, 0, 4],
+  thighR: [-8, 0, -4],
+});
+
+export const ZENKUTSU = pose({
+  hipsPos: [0.02, 0.84, 0.08],
+  hipsRot: [6, 28, 0],
+  spine: [6, -8, 0],
+  chest: [4, -10, 0],
+  head: [-6, -16, 0],
+  clavicleL: [0, 12, 8],
+  clavicleR: [0, -8, -6],
+  upperArmL: [18, 10, 28],
+  upperArmR: [-28, -20, -18],
+  forearmL: [78, 0, 8],
+  forearmR: [92, 10, -6],
+  handL: [10, 0, 0],
+  handR: [8, 0, 0],
+  thighL: [-28, 8, 10],
+  shinL: [38, 0, 0],
+  footL: [-8, 8, 0],
+  thighR: [18, -6, -8],
+  shinR: [8, 0, 0],
+  footR: [12, -18, 0],
+});
+
+export const GUARD = pose({
+  hipsPos: [0, 0.86, 0.02],
+  hipsRot: [4, 22, 0],
+  spine: [4, -6, 0],
+  chest: [2, -8, 0],
+  head: [-4, -12, 0],
+  upperArmL: [8, 18, 32],
+  upperArmR: [-12, -16, -28],
+  forearmL: [88, 0, 10],
+  forearmR: [96, 8, -8],
+  thighL: [-16, 6, 8],
+  shinL: [24, 0, 0],
+  thighR: [12, -4, -6],
+  shinR: [10, 0, 0],
+});
+
+export const OI_ZUKI_WIND = pose({
+  hipsPos: [-0.04, 0.85, -0.02],
+  hipsRot: [4, 8, 0],
+  spine: [2, 16, 0],
+  chest: [2, 18, 0],
+  head: [-2, 6, 0],
+  upperArmL: [-8, 8, 24],
+  upperArmR: [22, -28, -42],
+  forearmL: [70, 0, 0],
+  forearmR: [110, 0, 0],
+  thighL: [-10, 4, 8],
+  shinL: [18, 0, 0],
+  thighR: [16, -4, -8],
+  shinR: [12, 0, 0],
+});
+
+export const OI_ZUKI = pose({
+  hipsPos: [0.08, 0.83, 0.22],
+  hipsRot: [8, 42, 0],
+  spine: [8, -18, 0],
+  chest: [6, -22, 0],
+  head: [-8, -20, 0],
+  upperArmL: [28, 16, 38],
+  upperArmR: [-78, -8, -8],
+  forearmL: [96, 0, 8],
+  forearmR: [8, 0, 0],
+  handR: [0, 0, 0],
+  thighL: [-38, 10, 12],
+  shinL: [48, 0, 0],
+  footL: [-10, 10, 0],
+  thighR: [22, -8, -10],
+  shinR: [6, 0, 0],
+  footR: [16, -22, 0],
+});
+
+export const GYAKU_ZUKI = pose({
+  hipsPos: [0.04, 0.83, 0.16],
+  hipsRot: [6, -8, 0],
+  spine: [6, 22, 0],
+  chest: [4, 26, 0],
+  head: [-6, 8, 0],
+  upperArmL: [-82, 6, 10],
+  upperArmR: [18, -18, -36],
+  forearmL: [6, 0, 0],
+  forearmR: [100, 8, -6],
+  thighL: [-32, 8, 10],
+  shinL: [42, 0, 0],
+  thighR: [20, -6, -8],
+  shinR: [8, 0, 0],
+});
+
+export const SHUTO = pose({
+  hipsPos: [0, 0.85, 0.04],
+  hipsRot: [4, 34, 0],
+  spine: [4, -10, 0],
+  chest: [2, -14, 0],
+  head: [-4, -16, 0],
+  upperArmL: [-20, 40, 70],
+  upperArmR: [-10, -50, -78],
+  forearmL: [40, 20, 0],
+  forearmR: [28, -16, 0],
+  handL: [0, 0, 40],
+  handR: [0, 0, -40],
+  thighL: [-22, 8, 10],
+  shinL: [30, 0, 0],
+  thighR: [16, -6, -8],
+  shinR: [10, 0, 0],
+});
+
+export const AGE_UKE = pose({
+  hipsPos: [0, 0.86, 0],
+  hipsRot: [2, 18, 0],
+  chest: [0, -6, 0],
+  head: [-8, -8, 0],
+  upperArmL: [-10, 10, 20],
+  upperArmR: [-128, -10, -18],
+  forearmL: [90, 0, 0],
+  forearmR: [42, 0, 0],
+  thighL: [-14, 4, 8],
+  shinL: [20, 0, 0],
+  thighR: [10, -4, -6],
+});
+
+export const GEDAN = pose({
+  hipsPos: [0.02, 0.84, 0.06],
+  hipsRot: [8, 26, 0],
+  spine: [8, -8, 0],
+  chest: [4, -10, 0],
+  head: [-4, -12, 0],
+  upperArmL: [20, 12, 30],
+  upperArmR: [38, -8, -12],
+  forearmL: [86, 0, 0],
+  forearmR: [18, 0, 0],
+  thighL: [-26, 8, 10],
+  shinL: [34, 0, 0],
+  thighR: [16, -6, -8],
+});
+
+export const MAE_GERI_CHAMBER = pose({
+  hipsPos: [0, 0.9, 0],
+  hipsRot: [0, 24, 0],
+  chest: [-4, -8, 0],
+  head: [-2, -10, 0],
+  upperArmL: [10, 16, 30],
+  upperArmR: [-8, -14, -26],
+  forearmL: [90, 0, 0],
+  forearmR: [94, 0, 0],
+  thighL: [-8, 4, 6],
+  shinL: [12, 0, 0],
+  thighR: [-78, 8, -4],
+  shinR: [118, 0, 0],
+  footR: [10, 0, 0],
+});
+
+export const MAE_GERI = pose({
+  hipsPos: [0.02, 0.9, 0.1],
+  hipsRot: [-6, 28, 0],
+  spine: [-8, -6, 0],
+  chest: [-6, -8, 0],
+  head: [4, -12, 0],
+  upperArmL: [16, 18, 34],
+  upperArmR: [8, -20, -30],
+  forearmL: [80, 0, 0],
+  forearmR: [70, 0, 0],
+  thighL: [6, 4, 6],
+  shinL: [8, 0, 0],
+  thighR: [-92, 6, -2],
+  shinR: [8, 0, 0],
+  footR: [-18, 0, 0],
+});
+
+export const MAWASHI_CHAMBER = pose({
+  hipsPos: [0, 0.9, 0],
+  hipsRot: [0, -10, 8],
+  chest: [0, 16, 0],
+  head: [0, 10, 0],
+  upperArmL: [-20, 30, 50],
+  upperArmR: [10, -10, -24],
+  forearmL: [50, 0, 0],
+  forearmR: [90, 0, 0],
+  thighL: [4, 0, 8],
+  thighR: [-40, 50, -20],
+  shinR: [100, 0, 0],
+});
+
+export const MAWASHI = pose({
+  hipsPos: [0.04, 0.9, 0.06],
+  hipsRot: [-4, -48, 10],
+  spine: [0, -16, 0],
+  chest: [0, -20, 0],
+  head: [0, 18, 0],
+  upperArmL: [-30, 40, 60],
+  upperArmR: [20, -30, -40],
+  forearmL: [40, 0, 0],
+  forearmR: [70, 0, 0],
+  thighL: [8, -8, 10],
+  shinL: [6, 0, 0],
+  thighR: [-20, 10, -78],
+  shinR: [12, 0, 0],
+  footR: [0, 0, -20],
+});
+
+export const USHIRO = pose({
+  hipsPos: [0, 0.9, -0.08],
+  hipsRot: [18, 180, 0],
+  spine: [10, 0, 0],
+  chest: [8, 0, 0],
+  head: [-16, 0, 0],
+  upperArmL: [20, 10, 24],
+  upperArmR: [20, -10, -24],
+  forearmL: [70, 0, 0],
+  forearmR: [70, 0, 0],
+  thighL: [10, 0, 6],
+  shinL: [8, 0, 0],
+  thighR: [-70, 0, 0],
+  shinR: [6, 0, 0],
+  footR: [-10, 0, 0],
+});
+
+export const TORNADO_APEX = pose({
+  hipsPos: [0, 1.38, 0.1],
+  hipsRot: [-8, 200, 12],
+  spine: [-6, 10, 0],
+  chest: [-4, 12, 0],
+  head: [6, -20, 0],
+  upperArmL: [-40, 20, 70],
+  upperArmR: [-20, -30, -50],
+  forearmL: [40, 0, 0],
+  forearmR: [50, 0, 0],
+  thighL: [-30, 20, 16],
+  shinL: [70, 0, 0],
+  thighR: [-10, -10, -86],
+  shinR: [16, 0, 0],
+  footR: [0, 0, -16],
+});
+
+export const LAND = pose({
+  hipsPos: [0, 0.78, 0.04],
+  hipsRot: [10, 24, 0],
+  spine: [10, -6, 0],
+  chest: [6, -8, 0],
+  head: [-8, -10, 0],
+  upperArmL: [16, 12, 28],
+  upperArmR: [8, -12, -24],
+  forearmL: [80, 0, 0],
+  forearmR: [84, 0, 0],
+  thighL: [-28, 8, 12],
+  shinL: [46, 0, 0],
+  thighR: [-18, -6, -10],
+  shinR: [36, 0, 0],
+});
+
+export const PALM_WIND = pose({
+  hipsPos: [-0.02, 0.86, -0.04],
+  hipsRot: [4, 6, 0],
+  chest: [2, 20, 0],
+  head: [0, 8, 0],
+  upperArmL: [10, 10, 26],
+  upperArmR: [16, -36, -48],
+  forearmL: [80, 0, 0],
+  forearmR: [100, 0, 0],
+  handR: [-20, 0, 0],
+  thighL: [-12, 4, 8],
+  shinL: [18, 0, 0],
+  thighR: [14, -4, -8],
+});
+
+export const PALM_STRIKE = pose({
+  hipsPos: [0.1, 0.82, 0.28],
+  hipsRot: [10, 36, 0],
+  spine: [10, -16, 0],
+  chest: [8, -18, 0],
+  head: [-8, -16, 0],
+  upperArmL: [24, 14, 34],
+  upperArmR: [-86, -4, -6],
+  forearmL: [92, 0, 0],
+  forearmR: [4, 0, 0],
+  handR: [-70, 0, 0],
+  thighL: [-40, 10, 12],
+  shinL: [50, 0, 0],
+  thighR: [24, -8, -10],
+  footR: [14, -20, 0],
+});
+
+export const AXE_CHAMBER = pose({
+  hipsPos: [0, 0.92, 0],
+  hipsRot: [-4, 20, 0],
+  chest: [-8, -6, 0],
+  head: [4, -8, 0],
+  upperArmL: [-10, 20, 40],
+  upperArmR: [-10, -20, -36],
+  forearmL: [70, 0, 0],
+  forearmR: [70, 0, 0],
+  thighL: [4, 0, 6],
+  thighR: [-140, 8, -6],
+  shinR: [16, 0, 0],
+  footR: [-10, 0, 0],
+});
+
+export const AXE_KICK = pose({
+  hipsPos: [0.02, 0.8, 0.12],
+  hipsRot: [16, 22, 0],
+  spine: [12, -4, 0],
+  chest: [8, -6, 0],
+  head: [-10, -8, 0],
+  upperArmL: [20, 12, 30],
+  upperArmR: [16, -12, -28],
+  forearmL: [80, 0, 0],
+  forearmR: [80, 0, 0],
+  thighL: [-20, 6, 10],
+  shinL: [30, 0, 0],
+  thighR: [-20, 4, -4],
+  shinR: [8, 0, 0],
+  footR: [20, 0, 0],
+});
+
+export const FLYING_SIDE = pose({
+  hipsPos: [0.2, 1.22, 0.35],
+  hipsRot: [0, 90, -8],
+  spine: [0, 0, 8],
+  chest: [0, 0, 6],
+  head: [0, -20, 0],
+  upperArmL: [-20, 10, 80],
+  upperArmR: [30, -20, -20],
+  forearmL: [30, 0, 0],
+  forearmR: [80, 0, 0],
+  thighL: [-20, 0, 20],
+  shinL: [40, 0, 0],
+  thighR: [-8, 0, -88],
+  shinR: [6, 0, 0],
+  footR: [0, 0, -10],
+});
+
+export const COMBO_A = pose({
+  hipsPos: [0.06, 0.84, 0.18],
+  hipsRot: [6, 36, 0],
+  chest: [4, -16, 0],
+  head: [-6, -14, 0],
+  upperArmL: [20, 12, 32],
+  upperArmR: [-80, -6, -8],
+  forearmL: [94, 0, 0],
+  forearmR: [10, 0, 0],
+  thighL: [-34, 8, 10],
+  shinL: [44, 0, 0],
+  thighR: [18, -6, -8],
+});
+
+export const COMBO_B = pose({
+  hipsPos: [0.02, 0.84, 0.14],
+  hipsRot: [6, 4, 0],
+  chest: [4, 20, 0],
+  head: [-6, 6, 0],
+  upperArmL: [-80, 6, 8],
+  upperArmR: [16, -16, -32],
+  forearmL: [8, 0, 0],
+  forearmR: [98, 0, 0],
+  thighL: [-30, 8, 10],
+  shinL: [40, 0, 0],
+  thighR: [16, -6, -8],
+});
+
+export const SPIN_540 = pose({
+  hipsPos: [0.05, 1.42, 0.12],
+  hipsRot: [-10, 720, 14],
+  spine: [-4, 8, 0],
+  chest: [-2, 10, 0],
+  head: [4, -24, 0],
+  upperArmL: [-50, 24, 74],
+  upperArmR: [-16, -28, -48],
+  forearmL: [36, 0, 0],
+  forearmR: [48, 0, 0],
+  thighL: [-24, 16, 18],
+  shinL: [64, 0, 0],
+  thighR: [-6, -8, -90],
+  shinR: [10, 0, 0],
+});
+
+export const GROUND_SLAM = pose({
+  hipsPos: [0, 0.62, 0.08],
+  hipsRot: [28, 30, 0],
+  spine: [18, -6, 0],
+  chest: [12, -8, 0],
+  head: [-16, -8, 0],
+  upperArmL: [50, 10, 20],
+  upperArmR: [50, -10, -20],
+  forearmL: [20, 0, 0],
+  forearmR: [20, 0, 0],
+  handL: [-40, 0, 0],
+  handR: [-40, 0, 0],
+  thighL: [-50, 10, 16],
+  shinL: [78, 0, 0],
+  thighR: [-46, -8, -14],
+  shinR: [74, 0, 0],
+});
+
+export const ZANSHIN = pose({
+  hipsPos: [0, 0.85, 0.04],
+  hipsRot: [4, 20, 0],
+  spine: [4, -6, 0],
+  chest: [2, -8, 0],
+  head: [-6, -10, 0],
+  upperArmL: [12, 14, 26],
+  upperArmR: [-18, -12, -22],
+  forearmL: [84, 0, 0],
+  forearmR: [90, 0, 0],
+  thighL: [-20, 6, 8],
+  shinL: [28, 0, 0],
+  thighR: [14, -4, -6],
+  shinR: [10, 0, 0],
+});
