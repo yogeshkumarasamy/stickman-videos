@@ -72,7 +72,7 @@ export class BoardSet {
         if (pos) spawned.push(pos);
       }
     }
-    this.group.visible = time >= 32 && time < 47.5;
+    this.group.visible = time >= 31.2 && time < 47.5;
     return spawned;
   }
 }

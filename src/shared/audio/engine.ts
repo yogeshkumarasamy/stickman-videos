@@ -49,7 +49,7 @@ export class AudioEngine {
       return;
     }
     if (showTime + 0.05 < this.lastShowTime) this.reset(showTime);
-    const bpm = slowmo ? 48 : showTime < 6 ? 72 : showTime < 18 ? 96 : showTime < 32 ? 112 : showTime < 46 ? 124 : showTime < 56 ? 138 : 80;
+    const bpm = slowmo ? 56 : showTime < 6 ? 84 : showTime < 18 ? 124 : showTime < 32 ? 136 : showTime < 46 ? 144 : showTime < 56 ? 156 : 88;
     const beat = 60 / bpm;
     if (this.nextBeat < showTime) this.nextBeat = showTime;
     while (this.nextBeat < showTime + 0.18) {

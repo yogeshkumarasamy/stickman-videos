@@ -45,9 +45,8 @@ export function easeInExpo(t: number): number {
 }
 
 export function snapEase(t: number): number {
-  if (t < 0.18) return easeInCubic(t / 0.18) * 0.08;
-  if (t < 0.42) return 0.08;
-  return 0.08 + easeOutExpo((t - 0.42) / 0.58) * 0.92;
+  if (t < 0.12) return easeInCubic(t / 0.12) * 0.04;
+  return 0.04 + easeOutExpo((t - 0.12) / 0.88) * 0.96;
 }
 
 export type EaseName =
