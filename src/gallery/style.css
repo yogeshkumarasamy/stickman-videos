@@ -1,0 +1,111 @@
+:root {
+  color-scheme: dark;
+  --bg: #07060a;
+  --paper: #f6efe4;
+  --muted: #b9a89a;
+  --gold: #f0c27a;
+  --line: rgba(255, 214, 170, 0.16);
+  font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(900px 500px at 50% -10%, #2a1810 0%, #07060a 55%);
+  color: var(--paper);
+}
+
+.wrap {
+  width: min(980px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 48px 0 72px;
+}
+
+.kicker {
+  letter-spacing: 0.32em;
+  font-size: 12px;
+  color: var(--gold);
+  margin: 0 0 10px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(32px, 6vw, 56px);
+  letter-spacing: 0.04em;
+}
+
+.lead {
+  color: var(--muted);
+  max-width: 42rem;
+  line-height: 1.5;
+}
+
+#video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 18px;
+  margin-top: 32px;
+}
+
+.card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.03);
+  transition: transform 160ms ease, border-color 160ms ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(240, 194, 122, 0.5);
+}
+
+.thumb {
+  aspect-ratio: 9 / 16;
+  max-height: 280px;
+  display: grid;
+  place-content: end start;
+  padding: 16px;
+  background:
+    linear-gradient(180deg, rgba(0,0,0,0.05), rgba(0,0,0,0.55)),
+    radial-gradient(circle at 50% 30%, #c9843a, #3a1c12 55%, #120c0a);
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.meta {
+  padding: 14px 16px 16px;
+}
+
+.meta h2 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.meta p {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.meta span {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
